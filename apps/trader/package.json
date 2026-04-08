@@ -1,0 +1,22 @@
+{
+  "name": "@trading/trader",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --import tsx src/index.ts",
+    "start": "node --import tsx src/index.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@trading/broker-kite": "workspace:*",
+    "@trading/core": "workspace:*",
+    "@trading/events": "workspace:*",
+    "@trading/execution": "workspace:*",
+    "@trading/market-data": "workspace:*",
+    "@trading/notifications": "workspace:*",
+    "@trading/simulator": "workspace:*",
+    "@trading/storage": "workspace:*",
+    "pino": "^9.11.0"
+  }
+}
