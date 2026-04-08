@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2023"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "moduleDetection": "force",
+    "strict": true,
+    "noImplicitOverride": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "useUnknownInCatchVariables": true,
+    "noFallthroughCasesInSwitch": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "verbatimModuleSyntax": true,
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "@trading/core": ["packages/core/src/index.ts"],
+      "@trading/core/*": ["packages/core/src/*"],
+      "@trading/events": ["packages/events/src/index.ts"],
+      "@trading/events/*": ["packages/events/src/*"],
+      "@trading/execution": ["packages/execution/src/index.ts"],
+      "@trading/execution/*": ["packages/execution/src/*"],
+      "@trading/simulator": ["packages/simulator/src/index.ts"],
+      "@trading/simulator/*": ["packages/simulator/src/*"],
+      "@trading/broker-kite": ["packages/broker-kite/src/index.ts"],
+      "@trading/broker-kite/*": ["packages/broker-kite/src/*"],
+      "@trading/market-data": ["packages/market-data/src/index.ts"],
+      "@trading/market-data/*": ["packages/market-data/src/*"],
+      "@trading/storage": ["packages/storage/src/index.ts"],
+      "@trading/storage/*": ["packages/storage/src/*"],
+      "@trading/notifications": ["packages/notifications/src/index.ts"],
+      "@trading/notifications/*": ["packages/notifications/src/*"]
+    }
+  }
+}
